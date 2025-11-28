@@ -14,3 +14,6 @@ A Node.js/Express REST API enabling users to link up for outdoor activities.
 2. Install dependencies:
    ```bash
    npm install
+3. Start the server:
+   ```bash
+   npm start
